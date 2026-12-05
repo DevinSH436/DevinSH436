@@ -99,6 +99,27 @@ I enjoy turning research ideas and new AI tech into practical, reliable software
 | [**FaceBio**](https://github.com/DevinSH436/FaceBio) | **Face-recognition attendance system with a conversational AI layer.** Real-time webcam recognition using dlib CNN face embeddings marks students present or absent and flags people outside the batch. A **LangChain + Ollama** chatbot answers questions like *"What is student 22103150's attendance %?"* | Python · OpenCV · dlib · face_recognition · Streamlit · LangChain · Ollama · Pandas · NumPy | Face embeddings and distance thresholds for identity matching · connecting an LLM to structured data with LangChain so answers come from real records, not guesses · running the whole AI stack locally for privacy |
 | [**AI Quant Trading Platform**](https://github.com/DevinSH436/stock_ai_project) | **End-to-end ML trading system.** Pulls market data from Alpaca, engineers technical indicators (RSI, SMA/EMA, momentum, volatility, trend), trains and compares four classifiers, auto-selects the best one, and turns its probabilities into confidence-gated buy/sell signals. Backtests with Sharpe ratio and max drawdown, then paper trades on a schedule from a Flask dashboard | Python · scikit-learn · XGBoost · Random Forest · Gradient Boosting · Logistic Regression · Pandas · NumPy · Flask · PostgreSQL · SQLAlchemy · Alpaca API · Gunicorn | Feature engineering on time-series data · model selection across classifiers and handling class imbalance · using `predict_proba` confidence thresholds to trade less but better · judging a strategy by risk-adjusted metrics (Sharpe, drawdown), not just accuracy |
 
+## 📊 GitHub Activity:
+
+<div align="center">
+
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contributions and profile details" width="100%" />
+
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" height="170" />
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" height="170" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most committed languages" height="170" />
+<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Commits by time of day" height="170" />
+
+<img src="https://streak-stats.demolab.com?user=DevinSH436&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DevinSH436/DevinSH436/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DevinSH436/DevinSH436/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/DevinSH436/DevinSH436/output/github-snake-dark.svg" />
+</picture>
+
+</div>
+
 ---
 
 <div align="center"><i>Open to AI/ML engineering, Generative AI and research opportunities. Let's connect!</i></div>
