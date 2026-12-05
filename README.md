@@ -110,14 +110,6 @@ I enjoy turning research ideas and new AI tech into practical, reliable software
 <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most committed languages" height="170" />
 <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Commits by time of day" height="170" />
 
-<img src="https://streak-stats.demolab.com?user=DevinSH436&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DevinSH436/DevinSH436/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DevinSH436/DevinSH436/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/DevinSH436/DevinSH436/output/github-snake-dark.svg" />
-</picture>
-
 </div>
 
 ---
